@@ -13,5 +13,4 @@ export class ItemCardComponent {
 
   @Input()
   item!: WebProject;
-
 }

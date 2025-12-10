@@ -17,7 +17,6 @@ export interface WebProject {
   styleUrls: ['./items-list.css']
 })
 export class ItemsListComponent {
-
   projects: WebProject[] = [
     {
       id: 1,
